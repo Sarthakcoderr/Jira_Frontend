@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:5000/api";
+const BASE_URL = "https://jira-backend-taupe.vercel.app/api";
 
 export const apiRequest = async (endpoint, method = "GET", body = null) => {
     const token = localStorage.getItem("token");
