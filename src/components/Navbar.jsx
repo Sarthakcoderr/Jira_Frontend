@@ -21,7 +21,7 @@ const Navbar = () => {
           <span className="fw-semibold">
             Welcome, {user?.name}
           </span>
-          <span data-bs-toggle="tooltip" title="Role" className="badge bg-primary ms-2">
+          <span data-bs-toggle="tooltip" title="Role" className="badge bg-primary ms-2 text-capitalize">
             {user?.role}
           </span>
         </div>
